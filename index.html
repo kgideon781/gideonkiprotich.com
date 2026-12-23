@@ -219,6 +219,9 @@ footer.f{padding:22px max(5vw,16px);font-size:13.5px;color:var(--soft);display:f
 }
 .hero h1 em,.figs strong,.big strong,.nums strong,.mark{font-family:"Doto",Inter,monospace;font-weight:900;letter-spacing:-.02em}
 h1,h2,h3{font-weight:800;letter-spacing:-.035em}
+.mewrap{display:flex;justify-content:center;padding:12px 26px 0 12px;-webkit-mask-image:linear-gradient(#000 55%,transparent 97%);mask-image:linear-gradient(#000 55%,transparent 97%)}
+.art img.me{transform:scale(1.05);filter:drop-shadow(2.5px 0 0 var(--ink)) drop-shadow(-2.5px 0 0 var(--ink)) drop-shadow(0 2.5px 0 var(--ink)) drop-shadow(0 -2.5px 0 var(--ink)) drop-shadow(14px 12px 0 #fff) drop-shadow(1.5px 0 0 var(--ink)) drop-shadow(-1.5px 0 0 var(--ink)) drop-shadow(0 1.5px 0 var(--ink)) drop-shadow(0 -1.5px 0 var(--ink))}
+@media(max-width:560px){.art .tag.t1{top:46%!important;left:0!important}}
 </style>
 </head>
 <body>
@@ -240,8 +243,8 @@ h1,h2,h3{font-weight:800;letter-spacing:-.035em}
       <div class="cta"><a class="btn p" href="#arc">See the work</a><a class="btn" href="#contact">Get in touch</a></div>
     </div>
     <div class="art">
-      <img class="me" src="img/gideon.webp" alt="Gideon Kiprotich, black-and-white portrait on a Nairobi street" width="1000" height="1190">
-      <span class="tag" style="left:2%;top:10%">Full-stack · Web &amp; Mobile</span>
+      <span class="mewrap"><img class="me" src="img/gideon-cut.webp" alt="Gideon Kiprotich, black-and-white portrait on a Nairobi street" width="1000" height="1190"></span>
+      <span class="tag t1" style="left:2%;top:10%">Full-stack · Web &amp; Mobile</span>
       <span class="tag" style="right:0;top:38%">React · WordPress · Django</span>
       <span class="tag" style="left:8%;bottom:8%">APIs · Cloud · Data</span>
     </div>
