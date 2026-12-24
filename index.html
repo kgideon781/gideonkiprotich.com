@@ -222,6 +222,11 @@ h1,h2,h3{font-weight:800;letter-spacing:-.035em}
 .mewrap{display:flex;justify-content:center;padding:12px 26px 0 12px;-webkit-mask-image:linear-gradient(#000 55%,transparent 97%);mask-image:linear-gradient(#000 55%,transparent 97%)}
 .art img.me{transform:scale(1.05);filter:drop-shadow(1.5px 0 0 #0b0b0b) drop-shadow(-1.5px 0 0 #0b0b0b) drop-shadow(0 1.5px 0 #0b0b0b) drop-shadow(0 -1.5px 0 #0b0b0b) drop-shadow(4px 0 0 #fff) drop-shadow(-4px 0 0 #fff) drop-shadow(0 4px 0 #fff) drop-shadow(0 -4px 0 #fff)}
 @media(max-width:560px){.art .tag.t1{top:46%!important;left:0!important}}
+.vla2{margin-top:28px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.vla2 figure{margin:0}.vla2 figcaption{font-size:14px;color:var(--soft);margin-top:10px}
+.vlanotes{display:grid;gap:18px}.vlanotes>div{border:1.5px solid var(--line);border-radius:16px;padding:20px 22px;background:var(--panel)}
+.vlanotes>div:first-child{border-color:var(--red)}.vlanotes h3{font-size:20px;margin-bottom:8px}.vlanotes p{margin:0;color:var(--soft)}.vlanotes .pts{margin:6px 0 0}.vlanotes .pts li{font-size:15px}
+@media(max-width:900px){.vla2{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -229,7 +234,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.035em}
 <nav><div class="wrap">
   <a class="mark" href="#top"><i></i>Gideon Kiprotich</a>
   <div class="nl">
-    <a class="hide" href="#arc">Work</a><a class="hide" href="#redcap">REDCap</a><a class="hide" href="#more">More builds</a><a class="hide" href="#stories">Talks</a><a class="hide" href="#skills">Skills</a>
+    <a class="hide" href="#arc">Work</a><a class="hide" href="#redcap">REDCap</a><a class="hide" href="#vla">Academy</a><a class="hide" href="#more">More builds</a><a class="hide" href="#stories">Talks</a><a class="hide" href="#skills">Skills</a>
     <a class="btn p" href="#contact">Hire me</a>
   </div>
 </div></nav>
@@ -332,6 +337,45 @@ h1,h2,h3{font-weight:800;letter-spacing:-.035em}
 <div class="wrap sub2">
   <figure><div class="browser"><div class="bar"><i></i><i></i><i></i><span>safaricart.co.ke · Hot deals</span></div><img src="img/safaricart-deals.webp" alt="SafariCart hot deals: discounted cookers from a verified vendor" width="826" height="355"></div><figcaption>Hot deals: vendor discounts with the original price struck through.</figcaption></figure>
   <figure><div class="browser"><div class="bar"><i></i><i></i><i></i><span>safaricart.co.ke · Trending</span></div><img src="img/safaricart-trending.webp" alt="SafariCart trending products from vendors across Kenya" width="826" height="355"></div><figcaption>Trending now: products from verified vendors across Kenya.</figcaption></figure>
+</div></section>
+
+<section id="vla" class="band" style="padding-top:0"><div class="wrap proj flip">
+  <div>
+    <div class="kick">Learning platform · Live</div>
+    <h2>APHRC Virtual Learning Academy</h2>
+    <p>Where researchers across Africa learn to write grants, manage them and lead teams, in English, French and Portuguese. I led the technical side of rebuilding it: I set the scope and architecture, built plugins and integrations, and supervised the consultant who worked on it with us. Today I lead the group of three that runs it, maintains it and builds what comes next.</p>
+    <div class="nums">
+      <div><strong>20,000+</strong><span>users on the platform</span></div>
+      <div><strong>3</strong><span>languages: English, French, Portuguese</span></div>
+      <div><strong>2,000</strong><span>enrolments across six grant-writing courses</span></div>
+      <div><strong>381</strong><span>learners enrolled automatically from REDCap</span></div>
+    </div>
+    <ul class="pts">
+      <li><b>AI PAIRR</b>: a Moodle plugin that works hand in hand with the Workshop activity. Learners get an AI review of their proposal, improve the draft, then go through peer review.</li>
+      <li><b>Back Office</b>: custom reporting interfaces that give programme staff the reports standard Moodle lacks.</li>
+      <li><b>Automatic enrolment</b>: one REDCap form creates the Moodle account, enrols the learner in the right course and group, and sends the emails.</li>
+      <li><b>Custom front end</b>: a modern look and feel on top of Moodle, built jointly with our consultant.</li>
+    </ul>
+    <div class="chips"><span>Moodle</span><span>Custom plugins</span><span>PHP</span><span>AI</span><span>REDCap API</span><span>Moodle Web Services</span><span>SCORM</span><span>Instructional design</span></div>
+    <a class="live" href="https://soma.aphrc.org">Visit soma.aphrc.org →</a>
+  </div>
+  <div class="stage rev">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>soma.aphrc.org</span></div>
+      <img src="img/soma.webp" alt="APHRC Virtual Learning Academy home page: 'An invitation to upskill or reskill'" width="1440" height="900"></div>
+    <div class="phone"><img src="img/soma-m.webp" alt="The Virtual Learning Academy on a phone" width="600" height="1298"></div>
+  </div>
+</div>
+<div class="wrap vla2">
+  <figure><div class="browser"><div class="bar"><i></i><i></i><i></i><span>soma.aphrc.org/courses</span></div><img src="img/soma-course.webp" alt="A French-language grant-writing course page on the academy, with its module list" width="1440" height="900"></div><figcaption>One of the grant-writing courses, in French: modules learners work through before submitting a real proposal.</figcaption></figure>
+  <div class="vlanotes">
+    <div><h3>From old to new</h3><p>The academy ran on an outdated Moodle, with learner data spread across systems and staff enrolling people by hand. We rebuilt the experience, connected the systems and automated the routine work.</p></div>
+    <div><h3>I build the courses too</h3><ul class="pts">
+      <li><b>Research grant writing</b>: six self-paced courses, with separate PhD and pre-PhD tracks in each language. Learners finish by submitting a real proposal for review.</li>
+      <li><b>Good Grant Practice</b>: eight modules in each language, from budgeting to compliance. Each English and French module has 1,200+ enrolments.</li>
+      <li><b>Leadership development</b>: 35 courses set up in Moodle, from a collaboration between the Center for Creative Leadership and APHRC.</li>
+      <li><b>Interactive content</b>: when learners said there was too much reading, I replaced long text with video and interactive SCORM packages.</li>
+    </ul></div>
+  </div>
 </div></section>
 
 <section id="redcap" class="band rc">
@@ -464,7 +508,7 @@ const skills=[
 document.getElementById('skillgrid').innerHTML=skills.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
 
 const rows=[
- ['now','2022 \u2013 now','Software Engineer, Full Stack & Platform','APHRC, Nairobi. Africa Research Connect, the Community of Practice, the REDCap\u2013Moodle pipeline and the institution\u2019s web platforms; lead developer on the NRF grants system.'],
+ ['now','2022 \u2013 now','Software Engineer, Full Stack & Platform','APHRC, Nairobi. Africa Research Connect, the Community of Practice, the Virtual Learning Academy, the REDCap\u2013Moodle pipeline and the institution\u2019s web platforms; lead developer on the NRF grants system.'],
  ['','2021 \u2013 2022','Junior Systems Engineer','M-KOPA, Nairobi. Led migration of on-premise services to Microsoft Azure.'],
  ['','2020 \u2013 2021','Full-Stack Engineer (intern)','Codverts Systems. Android and web apps, including Keja.'],
  ['','2017 \u2013 2022','Freelance Full-Stack Developer','Kuhustle. Web apps, e-commerce stores and custom themes for clients across industries.'],
